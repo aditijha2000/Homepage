@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of [Your Name], PhD student at IIT Roorkee.">
+  <title>Aditi Jha | PhD Student, IIT Roorkee</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2939;
+      --muted: #526174;
+      --accent: #9c2f35;
+      --line: #e5e9ef;
+      --paper: #fff;
+      --wash: #f7f8fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+
+    .wrap {
+      width: min(100% - 2rem, 920px);
+      margin-inline: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--wash);
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-block: 1rem;
+    }
+
+    .brand {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: .94rem;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    main { padding-block: 3.5rem; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 2rem;
+      padding-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 .4rem;
+      color: var(--accent);
+      font-size: .85rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 3.6rem);
+      line-height: 1.12;
+      letter-spacing: -.04em;
+    }
+
+    .subtitle {
+      margin: .7rem 0 0;
+      color: var(--muted);
+      font-size: 1.12rem;
+    }
+
+    .portrait {
+      display: grid;
+      width: 140px;
+      aspect-ratio: 1;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--wash);
+      color: var(--muted);
+      font-size: .85rem;
+      text-align: center;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem 1rem;
+      margin-top: 1.2rem;
+    }
+
+    section {
+      padding-block: 1.8rem;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 .8rem;
+      font-size: 1.35rem;
+    }
+
+    p { margin: .5rem 0; }
+    .muted { color: var(--muted); }
+
+    ul {
+      margin: .5rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    li { margin-block: .45rem; }
+
+    footer {
+      padding-block: 1.3rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 600px) {
+      .top { align-items: flex-start; flex-direction: column; gap: .5rem; }
+      nav { gap: .7rem 1rem; }
+      main { padding-top: 2.5rem; }
+      .intro { grid-template-columns: 1fr; }
+      .portrait { width: 110px; grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#">[Your Name]</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">PhD Student · IIT Roorkee</p>
+        <h1>Aditi Jha</h1>
+        <p class="subtitle">Mehta Family School of Data Science and AI</p>
+        <div class="links" aria-label="Professional links">
+          <a href="mailto:aditi_j@mfs.iitr.ac.in">aditi_j@mfs.iitr.ac.in</a>
+          <a href="https://scholar.google.com/" rel="me">Google Scholar</a>
+          <a href="https://www.linkedin.com/" rel="me">LinkedIn</a>
+          <a href="https://github.com/" rel="me">GitHub</a>
+        </div>
+      </div>
+      <div class="portrait" role="img" aria-label="Placeholder for your profile photo">Profile photo</div>
+    </div>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am a PhD student in the Mehta Family School of Data Science and AI at the
+        Indian Institute of Technology Roorkee. My work focuses on the
+        intersection of Deep Reinforcement Learning and Operations Research.
+      </p>
+      <p class="muted">Add a short biography, your advisor's name, and any relevant academic background here.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <ul>
+        <li>[Research area or topic one]</li>
+        <li>[Research area or topic two]</li>
+        <li>[Research area or topic three]</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <ul>
+        <li><strong>[Paper title]</strong> — [Authors], [Journal or Conference], [Year]. <a href="#">Paper</a></li>
+        <li><strong>[Paper title]</strong> — [Authors], [Journal or Conference], [Year]. <a href="#">Paper</a></li>
+      </ul>
+      <p class="muted">Replace these examples with your publications or remove this section if not applicable.</p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul>
+        <li>[Course name] — [Role, semester/year]</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Mehta Family School of Data Science and AI<br>
+        Indian Institute of Technology Roorkee<br>
+        Roorkee, Uttarakhand, India
+      </p>
+      <p>Email: <a href="mailto:aditi_j@mfs.iitr.ac.in">aditi_j@mfs.iitr.ac.in</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Aditi Jha · Built with plain HTML and CSS</div>
+  </footer>
+</body>
+</html>
